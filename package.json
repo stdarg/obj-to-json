@@ -1,6 +1,6 @@
 {
   "name": "obj-to-json",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Methods to copy objects and convert JSON to obj and vice-versa in Node.js without throwing.",
   "main": "index.js",
   "scripts": {
@@ -22,7 +22,7 @@
     "url": "https://github.com/stdarg/obj-to-json/issues"
   },
   "dependencies": {
-    "debug": "4.1.1",
+    "debug": "4.3.1",
     "is2": "2.0.1"
   },
   "devDependencies": {
